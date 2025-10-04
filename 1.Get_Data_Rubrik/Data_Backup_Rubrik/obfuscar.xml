@@ -1,0 +1,8 @@
+<Obfuscator>
+  <Var name="InPath" value="C:\Users\fajar\Videos\Project Rubrik\Get data in morning\Data_Backup_Rubrik\Data_Backup_Rubrik\bin\Release" />
+  <Var name="OutPath" value="C:\Users\fajar\Videos\Project Rubrik\Protect" />
+
+  <Module file="$(InPath)\Data_Backup_Rubrik.exe">
+	<Type name="Data_Backup_Rubrik.Program" />
+  </Module>
+</Obfuscator>

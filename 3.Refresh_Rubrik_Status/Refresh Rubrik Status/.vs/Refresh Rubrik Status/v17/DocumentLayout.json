@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\fajar\\Music\\FIle Project\\3.Refresh_Rubrik_Status\\Refresh Rubrik Status\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CA670FD0-C1D3-47BD-8662-9655EEBCB875}|Refresh Rubrik Status vs 19\\Refresh Rubrik Status vs 19.csproj|c:\\users\\fajar\\music\\file project\\3.refresh_rubrik_status\\refresh rubrik status\\refresh rubrik status vs 19\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CA670FD0-C1D3-47BD-8662-9655EEBCB875}|Refresh Rubrik Status vs 19\\Refresh Rubrik Status vs 19.csproj|solutionrelative:refresh rubrik status vs 19\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\fajar\\Music\\FIle Project\\3.Refresh_Rubrik_Status\\Refresh Rubrik Status\\Refresh Rubrik Status vs 19\\Program.cs",
+              "RelativeDocumentMoniker": "Refresh Rubrik Status vs 19\\Program.cs",
+              "ToolTip": "C:\\Users\\fajar\\Music\\FIle Project\\3.Refresh_Rubrik_Status\\Refresh Rubrik Status\\Refresh Rubrik Status vs 19\\Program.cs",
+              "RelativeToolTip": "Refresh Rubrik Status vs 19\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T10:25:16.369Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

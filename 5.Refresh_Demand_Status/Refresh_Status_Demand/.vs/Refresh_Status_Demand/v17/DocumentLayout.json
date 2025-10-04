@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\fajar\\Music\\FIle Project\\5.Refresh_Demand_Status\\Refresh_Status_Demand\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{412E4727-3498-4333-808D-91E45255C037}|Refresh_Status_Demand\\Refresh_Status_Demand.csproj|c:\\users\\fajar\\music\\file project\\5.refresh_demand_status\\refresh_status_demand\\refresh_status_demand\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{412E4727-3498-4333-808D-91E45255C037}|Refresh_Status_Demand\\Refresh_Status_Demand.csproj|solutionrelative:refresh_status_demand\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\fajar\\Music\\FIle Project\\5.Refresh_Demand_Status\\Refresh_Status_Demand\\Refresh_Status_Demand\\Program.cs",
+              "RelativeDocumentMoniker": "Refresh_Status_Demand\\Program.cs",
+              "ToolTip": "C:\\Users\\fajar\\Music\\FIle Project\\5.Refresh_Demand_Status\\Refresh_Status_Demand\\Refresh_Status_Demand\\Program.cs",
+              "RelativeToolTip": "Refresh_Status_Demand\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T10:26:38.741Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

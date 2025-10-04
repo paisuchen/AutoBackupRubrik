@@ -1,0 +1,45 @@
+C:\Users\fajar\source\repos\Data_Backup_Rubrik\Data_Backup_Rubrik\bin\Debug\Data_Backup_Rubrik.exe.config
+C:\Users\fajar\source\repos\Data_Backup_Rubrik\Data_Backup_Rubrik\bin\Debug\Data_Backup_Rubrik.exe
+C:\Users\fajar\source\repos\Data_Backup_Rubrik\Data_Backup_Rubrik\bin\Debug\Data_Backup_Rubrik.pdb
+C:\Users\fajar\source\repos\Data_Backup_Rubrik\Data_Backup_Rubrik\bin\Debug\Newtonsoft.Json.dll
+C:\Users\fajar\source\repos\Data_Backup_Rubrik\Data_Backup_Rubrik\bin\Debug\Newtonsoft.Json.xml
+C:\Users\fajar\source\repos\Data_Backup_Rubrik\Data_Backup_Rubrik\obj\Debug\Data_Backup_Rubrik.csproj.AssemblyReference.cache
+C:\Users\fajar\source\repos\Data_Backup_Rubrik\Data_Backup_Rubrik\obj\Debug\Data_Backup_Rubrik.csproj.CoreCompileInputs.cache
+C:\Users\fajar\source\repos\Data_Backup_Rubrik\Data_Backup_Rubrik\obj\Debug\Data_Backup_Rubrik.csproj.CopyComplete
+C:\Users\fajar\source\repos\Data_Backup_Rubrik\Data_Backup_Rubrik\obj\Debug\Data_Backup_Rubrik.exe
+C:\Users\fajar\source\repos\Data_Backup_Rubrik\Data_Backup_Rubrik\obj\Debug\Data_Backup_Rubrik.pdb
+C:\Users\fajar\Videos\Project Rubrik\Get data in morning\Data_Backup_Rubrik\Data_Backup_Rubrik\bin\Debug\Data_Backup_Rubrik.exe.config
+C:\Users\fajar\Videos\Project Rubrik\Get data in morning\Data_Backup_Rubrik\Data_Backup_Rubrik\bin\Debug\Data_Backup_Rubrik.exe
+C:\Users\fajar\Videos\Project Rubrik\Get data in morning\Data_Backup_Rubrik\Data_Backup_Rubrik\bin\Debug\Data_Backup_Rubrik.pdb
+C:\Users\fajar\Videos\Project Rubrik\Get data in morning\Data_Backup_Rubrik\Data_Backup_Rubrik\bin\Debug\Newtonsoft.Json.dll
+C:\Users\fajar\Videos\Project Rubrik\Get data in morning\Data_Backup_Rubrik\Data_Backup_Rubrik\bin\Debug\Newtonsoft.Json.xml
+C:\Users\fajar\Videos\Project Rubrik\Get data in morning\Data_Backup_Rubrik\Data_Backup_Rubrik\obj\Debug\Data_Backup_Rubrik.csproj.AssemblyReference.cache
+C:\Users\fajar\Videos\Project Rubrik\Get data in morning\Data_Backup_Rubrik\Data_Backup_Rubrik\obj\Debug\Data_Backup_Rubrik.csproj.CoreCompileInputs.cache
+C:\Users\fajar\Videos\Project Rubrik\Get data in morning\Data_Backup_Rubrik\Data_Backup_Rubrik\obj\Debug\Data_Backup_Rubrik.csproj.CopyComplete
+C:\Users\fajar\Videos\Project Rubrik\Get data in morning\Data_Backup_Rubrik\Data_Backup_Rubrik\obj\Debug\Data_Backup_Rubrik.exe
+C:\Users\fajar\Videos\Project Rubrik\Get data in morning\Data_Backup_Rubrik\Data_Backup_Rubrik\obj\Debug\Data_Backup_Rubrik.pdb
+C:\Users\fajar\Videos\Project Rubrik\Get data in morning\Data_Backup_Rubrik\Data_Backup_Rubrik\bin\Debug\Data_Backup_Rubrik.exe.manifest
+C:\Users\fajar\Videos\Project Rubrik\Get data in morning\Data_Backup_Rubrik\Data_Backup_Rubrik\bin\Debug\Data_Backup_Rubrik.application
+C:\Users\fajar\Videos\Project Rubrik\Get data in morning\Data_Backup_Rubrik\Data_Backup_Rubrik\obj\Debug\Data_Backup_Rubrik.exe.manifest
+C:\Users\fajar\Videos\Project Rubrik\Get data in morning\Data_Backup_Rubrik\Data_Backup_Rubrik\obj\Debug\Data_Backup_Rubrik.application
+C:\Users\fajar\Videos\Project Rubrik\Get data in morning\Data_Backup_Rubrik\Data_Backup_Rubrik\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\fajar\Videos\Project Rubrik\Get data in morning\Data_Backup_Rubrik\Data_Backup_Rubrik\bin\Debug\RestSharp.dll
+C:\Users\fajar\Videos\Project Rubrik\Get data in morning\Data_Backup_Rubrik\Data_Backup_Rubrik\bin\Debug\System.Buffers.dll
+C:\Users\fajar\Videos\Project Rubrik\Get data in morning\Data_Backup_Rubrik\Data_Backup_Rubrik\bin\Debug\System.Memory.dll
+C:\Users\fajar\Videos\Project Rubrik\Get data in morning\Data_Backup_Rubrik\Data_Backup_Rubrik\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\fajar\Videos\Project Rubrik\Get data in morning\Data_Backup_Rubrik\Data_Backup_Rubrik\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\fajar\Videos\Project Rubrik\Get data in morning\Data_Backup_Rubrik\Data_Backup_Rubrik\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\fajar\Videos\Project Rubrik\Get data in morning\Data_Backup_Rubrik\Data_Backup_Rubrik\bin\Debug\System.Text.Json.dll
+C:\Users\fajar\Videos\Project Rubrik\Get data in morning\Data_Backup_Rubrik\Data_Backup_Rubrik\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\fajar\Videos\Project Rubrik\Get data in morning\Data_Backup_Rubrik\Data_Backup_Rubrik\bin\Debug\System.ValueTuple.dll
+C:\Users\fajar\Videos\Project Rubrik\Get data in morning\Data_Backup_Rubrik\Data_Backup_Rubrik\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\fajar\Videos\Project Rubrik\Get data in morning\Data_Backup_Rubrik\Data_Backup_Rubrik\bin\Debug\RestSharp.xml
+C:\Users\fajar\Videos\Project Rubrik\Get data in morning\Data_Backup_Rubrik\Data_Backup_Rubrik\bin\Debug\System.Buffers.xml
+C:\Users\fajar\Videos\Project Rubrik\Get data in morning\Data_Backup_Rubrik\Data_Backup_Rubrik\bin\Debug\System.Memory.xml
+C:\Users\fajar\Videos\Project Rubrik\Get data in morning\Data_Backup_Rubrik\Data_Backup_Rubrik\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\fajar\Videos\Project Rubrik\Get data in morning\Data_Backup_Rubrik\Data_Backup_Rubrik\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\fajar\Videos\Project Rubrik\Get data in morning\Data_Backup_Rubrik\Data_Backup_Rubrik\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\fajar\Videos\Project Rubrik\Get data in morning\Data_Backup_Rubrik\Data_Backup_Rubrik\bin\Debug\System.Text.Json.xml
+C:\Users\fajar\Videos\Project Rubrik\Get data in morning\Data_Backup_Rubrik\Data_Backup_Rubrik\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\fajar\Videos\Project Rubrik\Get data in morning\Data_Backup_Rubrik\Data_Backup_Rubrik\bin\Debug\System.ValueTuple.xml
+C:\Users\fajar\Videos\Project Rubrik\Get data in morning\Data_Backup_Rubrik\Data_Backup_Rubrik\obj\Debug\Data_Backup_Rubrik.exe.config

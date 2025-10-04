@@ -1,0 +1,8 @@
+<Obfuscator>
+  <Var name="InPath" value="C:\Users\fajar\Videos\Project Rubrik\Refresh_Status_Demand\Refresh_Status_Demand\bin\Release" />
+  <Var name="OutPath" value="C:\Users\fajar\Videos\Project Rubrik\Protect" />
+
+  <Module file="$(InPath)\Refresh_Status_Demand.exe">
+	<Type name="Refresh_Status_Demand.Program" />
+  </Module>
+</Obfuscator>

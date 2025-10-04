@@ -1,0 +1,8 @@
+<Obfuscator>
+  <Var name="InPath" value="C:\Users\fajar\Videos\Project Rubrik\Auto_TOD\Auto_Take_On_Demand\Auto_Take_On_Demand\bin\Release" />
+  <Var name="OutPath" value="C:\Users\fajar\Videos\Project Rubrik\Protect" />
+
+  <Module file="$(InPath)\Auto_Take_On_Demand.exe">
+	<Type name="Auto_Take_On_Demand.Program" />
+  </Module>
+</Obfuscator>

@@ -1,0 +1,41 @@
+C:\Users\fajar\source\repos\Refresh Rubrik Status\Refresh Rubrik Status vs 19\bin\Debug\Refresh Rubrik Status vs 19.exe.config
+C:\Users\fajar\source\repos\Refresh Rubrik Status\Refresh Rubrik Status vs 19\bin\Debug\Refresh Rubrik Status vs 19.exe
+C:\Users\fajar\source\repos\Refresh Rubrik Status\Refresh Rubrik Status vs 19\bin\Debug\Refresh Rubrik Status vs 19.pdb
+C:\Users\fajar\source\repos\Refresh Rubrik Status\Refresh Rubrik Status vs 19\bin\Debug\Newtonsoft.Json.dll
+C:\Users\fajar\source\repos\Refresh Rubrik Status\Refresh Rubrik Status vs 19\bin\Debug\Newtonsoft.Json.xml
+C:\Users\fajar\source\repos\Refresh Rubrik Status\Refresh Rubrik Status vs 19\obj\Debug\Refresh Rubrik Status vs 19.csproj.AssemblyReference.cache
+C:\Users\fajar\source\repos\Refresh Rubrik Status\Refresh Rubrik Status vs 19\obj\Debug\Refresh Rubrik Status vs 19.csproj.CoreCompileInputs.cache
+C:\Users\fajar\source\repos\Refresh Rubrik Status\Refresh Rubrik Status vs 19\obj\Debug\Refresh Rubrik Status vs 19.csproj.CopyComplete
+C:\Users\fajar\source\repos\Refresh Rubrik Status\Refresh Rubrik Status vs 19\obj\Debug\Refresh Rubrik Status vs 19.exe
+C:\Users\fajar\source\repos\Refresh Rubrik Status\Refresh Rubrik Status vs 19\obj\Debug\Refresh Rubrik Status vs 19.pdb
+C:\Users\fajar\Videos\Project Rubrik\Refresh Rubrik Status\Refresh Rubrik Status\Refresh Rubrik Status vs 19\bin\Debug\Refresh Rubrik Status vs 19.exe.config
+C:\Users\fajar\Videos\Project Rubrik\Refresh Rubrik Status\Refresh Rubrik Status\Refresh Rubrik Status vs 19\bin\Debug\Refresh Rubrik Status vs 19.exe
+C:\Users\fajar\Videos\Project Rubrik\Refresh Rubrik Status\Refresh Rubrik Status\Refresh Rubrik Status vs 19\bin\Debug\Refresh Rubrik Status vs 19.pdb
+C:\Users\fajar\Videos\Project Rubrik\Refresh Rubrik Status\Refresh Rubrik Status\Refresh Rubrik Status vs 19\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\fajar\Videos\Project Rubrik\Refresh Rubrik Status\Refresh Rubrik Status\Refresh Rubrik Status vs 19\bin\Debug\Newtonsoft.Json.dll
+C:\Users\fajar\Videos\Project Rubrik\Refresh Rubrik Status\Refresh Rubrik Status\Refresh Rubrik Status vs 19\bin\Debug\RestSharp.dll
+C:\Users\fajar\Videos\Project Rubrik\Refresh Rubrik Status\Refresh Rubrik Status\Refresh Rubrik Status vs 19\bin\Debug\System.Buffers.dll
+C:\Users\fajar\Videos\Project Rubrik\Refresh Rubrik Status\Refresh Rubrik Status\Refresh Rubrik Status vs 19\bin\Debug\System.Memory.dll
+C:\Users\fajar\Videos\Project Rubrik\Refresh Rubrik Status\Refresh Rubrik Status\Refresh Rubrik Status vs 19\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\fajar\Videos\Project Rubrik\Refresh Rubrik Status\Refresh Rubrik Status\Refresh Rubrik Status vs 19\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\fajar\Videos\Project Rubrik\Refresh Rubrik Status\Refresh Rubrik Status\Refresh Rubrik Status vs 19\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\fajar\Videos\Project Rubrik\Refresh Rubrik Status\Refresh Rubrik Status\Refresh Rubrik Status vs 19\bin\Debug\System.Text.Json.dll
+C:\Users\fajar\Videos\Project Rubrik\Refresh Rubrik Status\Refresh Rubrik Status\Refresh Rubrik Status vs 19\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\fajar\Videos\Project Rubrik\Refresh Rubrik Status\Refresh Rubrik Status\Refresh Rubrik Status vs 19\bin\Debug\System.ValueTuple.dll
+C:\Users\fajar\Videos\Project Rubrik\Refresh Rubrik Status\Refresh Rubrik Status\Refresh Rubrik Status vs 19\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\fajar\Videos\Project Rubrik\Refresh Rubrik Status\Refresh Rubrik Status\Refresh Rubrik Status vs 19\bin\Debug\Newtonsoft.Json.xml
+C:\Users\fajar\Videos\Project Rubrik\Refresh Rubrik Status\Refresh Rubrik Status\Refresh Rubrik Status vs 19\bin\Debug\RestSharp.xml
+C:\Users\fajar\Videos\Project Rubrik\Refresh Rubrik Status\Refresh Rubrik Status\Refresh Rubrik Status vs 19\bin\Debug\System.Buffers.xml
+C:\Users\fajar\Videos\Project Rubrik\Refresh Rubrik Status\Refresh Rubrik Status\Refresh Rubrik Status vs 19\bin\Debug\System.Memory.xml
+C:\Users\fajar\Videos\Project Rubrik\Refresh Rubrik Status\Refresh Rubrik Status\Refresh Rubrik Status vs 19\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\fajar\Videos\Project Rubrik\Refresh Rubrik Status\Refresh Rubrik Status\Refresh Rubrik Status vs 19\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\fajar\Videos\Project Rubrik\Refresh Rubrik Status\Refresh Rubrik Status\Refresh Rubrik Status vs 19\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\fajar\Videos\Project Rubrik\Refresh Rubrik Status\Refresh Rubrik Status\Refresh Rubrik Status vs 19\bin\Debug\System.Text.Json.xml
+C:\Users\fajar\Videos\Project Rubrik\Refresh Rubrik Status\Refresh Rubrik Status\Refresh Rubrik Status vs 19\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\fajar\Videos\Project Rubrik\Refresh Rubrik Status\Refresh Rubrik Status\Refresh Rubrik Status vs 19\bin\Debug\System.ValueTuple.xml
+C:\Users\fajar\Videos\Project Rubrik\Refresh Rubrik Status\Refresh Rubrik Status\Refresh Rubrik Status vs 19\obj\Debug\Refresh Rubrik Status vs 19.csproj.AssemblyReference.cache
+C:\Users\fajar\Videos\Project Rubrik\Refresh Rubrik Status\Refresh Rubrik Status\Refresh Rubrik Status vs 19\obj\Debug\Refresh Rubrik Status vs 19.exe.config
+C:\Users\fajar\Videos\Project Rubrik\Refresh Rubrik Status\Refresh Rubrik Status\Refresh Rubrik Status vs 19\obj\Debug\Refresh Rubrik Status vs 19.csproj.CoreCompileInputs.cache
+C:\Users\fajar\Videos\Project Rubrik\Refresh Rubrik Status\Refresh Rubrik Status\Refresh Rubrik Status vs 19\obj\Debug\Refresh Rubrik Status vs 19.csproj.CopyComplete
+C:\Users\fajar\Videos\Project Rubrik\Refresh Rubrik Status\Refresh Rubrik Status\Refresh Rubrik Status vs 19\obj\Debug\Refresh Rubrik Status vs 19.exe
+C:\Users\fajar\Videos\Project Rubrik\Refresh Rubrik Status\Refresh Rubrik Status\Refresh Rubrik Status vs 19\obj\Debug\Refresh Rubrik Status vs 19.pdb

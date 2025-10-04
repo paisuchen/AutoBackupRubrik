@@ -1,0 +1,8 @@
+<Obfuscator>
+  <Var name="InPath" value="C:\Users\fajar\Videos\Project Rubrik\Refresh Snapshot Data\Refresh_Data_Snapshot\Refresh_Data_Snapshot\bin\Release" />
+  <Var name="OutPath" value="C:\Users\fajar\Videos\Project Rubrik\Protect" />
+
+  <Module file="$(InPath)\Refresh_Data_Snapshot.exe">
+	<Type name="Refresh_Data_Snapshot.Program" />
+  </Module>
+</Obfuscator>

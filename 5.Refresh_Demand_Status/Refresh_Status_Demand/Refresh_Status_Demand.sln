@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.32901.82
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Refresh_Status_Demand", "Refresh_Status_Demand\Refresh_Status_Demand.csproj", "{412E4727-3498-4333-808D-91E45255C037}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{412E4727-3498-4333-808D-91E45255C037}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{412E4727-3498-4333-808D-91E45255C037}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{412E4727-3498-4333-808D-91E45255C037}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{412E4727-3498-4333-808D-91E45255C037}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9C86D495-B12D-4A3E-846C-BA2E7B58B0AD}
+	EndGlobalSection
+EndGlobal

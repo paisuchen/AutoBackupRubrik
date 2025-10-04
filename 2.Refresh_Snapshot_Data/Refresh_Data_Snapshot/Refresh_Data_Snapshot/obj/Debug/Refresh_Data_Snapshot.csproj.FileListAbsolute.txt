@@ -1,0 +1,41 @@
+C:\Users\fajar\source\repos\Refresh_Data_Snapshot\Refresh_Data_Snapshot\bin\Debug\Refresh_Data_Snapshot.exe.config
+C:\Users\fajar\source\repos\Refresh_Data_Snapshot\Refresh_Data_Snapshot\bin\Debug\Refresh_Data_Snapshot.exe
+C:\Users\fajar\source\repos\Refresh_Data_Snapshot\Refresh_Data_Snapshot\bin\Debug\Refresh_Data_Snapshot.pdb
+C:\Users\fajar\source\repos\Refresh_Data_Snapshot\Refresh_Data_Snapshot\bin\Debug\Newtonsoft.Json.dll
+C:\Users\fajar\source\repos\Refresh_Data_Snapshot\Refresh_Data_Snapshot\bin\Debug\Newtonsoft.Json.xml
+C:\Users\fajar\source\repos\Refresh_Data_Snapshot\Refresh_Data_Snapshot\obj\Debug\Refresh_Data_Snapshot.csproj.AssemblyReference.cache
+C:\Users\fajar\source\repos\Refresh_Data_Snapshot\Refresh_Data_Snapshot\obj\Debug\Refresh_Data_Snapshot.csproj.CoreCompileInputs.cache
+C:\Users\fajar\source\repos\Refresh_Data_Snapshot\Refresh_Data_Snapshot\obj\Debug\Refresh_Data_Snapshot.csproj.CopyComplete
+C:\Users\fajar\source\repos\Refresh_Data_Snapshot\Refresh_Data_Snapshot\obj\Debug\Refresh_Data_Snapshot.exe
+C:\Users\fajar\source\repos\Refresh_Data_Snapshot\Refresh_Data_Snapshot\obj\Debug\Refresh_Data_Snapshot.pdb
+C:\Users\fajar\Videos\Project Rubrik\Refresh Snapshot Data\Refresh_Data_Snapshot\Refresh_Data_Snapshot\bin\Debug\Refresh_Data_Snapshot.exe.config
+C:\Users\fajar\Videos\Project Rubrik\Refresh Snapshot Data\Refresh_Data_Snapshot\Refresh_Data_Snapshot\bin\Debug\Refresh_Data_Snapshot.exe
+C:\Users\fajar\Videos\Project Rubrik\Refresh Snapshot Data\Refresh_Data_Snapshot\Refresh_Data_Snapshot\bin\Debug\Refresh_Data_Snapshot.pdb
+C:\Users\fajar\Videos\Project Rubrik\Refresh Snapshot Data\Refresh_Data_Snapshot\Refresh_Data_Snapshot\bin\Debug\Newtonsoft.Json.dll
+C:\Users\fajar\Videos\Project Rubrik\Refresh Snapshot Data\Refresh_Data_Snapshot\Refresh_Data_Snapshot\bin\Debug\Newtonsoft.Json.xml
+C:\Users\fajar\Videos\Project Rubrik\Refresh Snapshot Data\Refresh_Data_Snapshot\Refresh_Data_Snapshot\obj\Debug\Refresh_Data_Snapshot.csproj.AssemblyReference.cache
+C:\Users\fajar\Videos\Project Rubrik\Refresh Snapshot Data\Refresh_Data_Snapshot\Refresh_Data_Snapshot\obj\Debug\Refresh_Data_Snapshot.csproj.CoreCompileInputs.cache
+C:\Users\fajar\Videos\Project Rubrik\Refresh Snapshot Data\Refresh_Data_Snapshot\Refresh_Data_Snapshot\obj\Debug\Refresh_Data_Snapshot.csproj.CopyComplete
+C:\Users\fajar\Videos\Project Rubrik\Refresh Snapshot Data\Refresh_Data_Snapshot\Refresh_Data_Snapshot\obj\Debug\Refresh_Data_Snapshot.exe
+C:\Users\fajar\Videos\Project Rubrik\Refresh Snapshot Data\Refresh_Data_Snapshot\Refresh_Data_Snapshot\obj\Debug\Refresh_Data_Snapshot.pdb
+C:\Users\fajar\Videos\Project Rubrik\Refresh Snapshot Data\Refresh_Data_Snapshot\Refresh_Data_Snapshot\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\fajar\Videos\Project Rubrik\Refresh Snapshot Data\Refresh_Data_Snapshot\Refresh_Data_Snapshot\bin\Debug\RestSharp.dll
+C:\Users\fajar\Videos\Project Rubrik\Refresh Snapshot Data\Refresh_Data_Snapshot\Refresh_Data_Snapshot\bin\Debug\System.Buffers.dll
+C:\Users\fajar\Videos\Project Rubrik\Refresh Snapshot Data\Refresh_Data_Snapshot\Refresh_Data_Snapshot\bin\Debug\System.Memory.dll
+C:\Users\fajar\Videos\Project Rubrik\Refresh Snapshot Data\Refresh_Data_Snapshot\Refresh_Data_Snapshot\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\fajar\Videos\Project Rubrik\Refresh Snapshot Data\Refresh_Data_Snapshot\Refresh_Data_Snapshot\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\fajar\Videos\Project Rubrik\Refresh Snapshot Data\Refresh_Data_Snapshot\Refresh_Data_Snapshot\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\fajar\Videos\Project Rubrik\Refresh Snapshot Data\Refresh_Data_Snapshot\Refresh_Data_Snapshot\bin\Debug\System.Text.Json.dll
+C:\Users\fajar\Videos\Project Rubrik\Refresh Snapshot Data\Refresh_Data_Snapshot\Refresh_Data_Snapshot\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\fajar\Videos\Project Rubrik\Refresh Snapshot Data\Refresh_Data_Snapshot\Refresh_Data_Snapshot\bin\Debug\System.ValueTuple.dll
+C:\Users\fajar\Videos\Project Rubrik\Refresh Snapshot Data\Refresh_Data_Snapshot\Refresh_Data_Snapshot\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\fajar\Videos\Project Rubrik\Refresh Snapshot Data\Refresh_Data_Snapshot\Refresh_Data_Snapshot\bin\Debug\RestSharp.xml
+C:\Users\fajar\Videos\Project Rubrik\Refresh Snapshot Data\Refresh_Data_Snapshot\Refresh_Data_Snapshot\bin\Debug\System.Buffers.xml
+C:\Users\fajar\Videos\Project Rubrik\Refresh Snapshot Data\Refresh_Data_Snapshot\Refresh_Data_Snapshot\bin\Debug\System.Memory.xml
+C:\Users\fajar\Videos\Project Rubrik\Refresh Snapshot Data\Refresh_Data_Snapshot\Refresh_Data_Snapshot\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\fajar\Videos\Project Rubrik\Refresh Snapshot Data\Refresh_Data_Snapshot\Refresh_Data_Snapshot\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\fajar\Videos\Project Rubrik\Refresh Snapshot Data\Refresh_Data_Snapshot\Refresh_Data_Snapshot\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\fajar\Videos\Project Rubrik\Refresh Snapshot Data\Refresh_Data_Snapshot\Refresh_Data_Snapshot\bin\Debug\System.Text.Json.xml
+C:\Users\fajar\Videos\Project Rubrik\Refresh Snapshot Data\Refresh_Data_Snapshot\Refresh_Data_Snapshot\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\fajar\Videos\Project Rubrik\Refresh Snapshot Data\Refresh_Data_Snapshot\Refresh_Data_Snapshot\bin\Debug\System.ValueTuple.xml
+C:\Users\fajar\Videos\Project Rubrik\Refresh Snapshot Data\Refresh_Data_Snapshot\Refresh_Data_Snapshot\obj\Debug\Refresh_Data_Snapshot.exe.config
